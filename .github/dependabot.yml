@@ -13,3 +13,14 @@ updates:
     directory: "/ruby"
     schedule:
       interval: "weekly"
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly" # 週1回チェック（daily や monthly も可）
+    groups:
+      npm-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch" # 大きな変更がない更新を1つにまとめる
